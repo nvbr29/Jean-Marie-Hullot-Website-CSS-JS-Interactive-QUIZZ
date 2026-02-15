@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz - Jean-Marie Hullot</title>
+    <link rel="icon" type="image/png" href="../images/logo.ico">
+	<link href="../css/styles.css" rel="stylesheet" />
+</head>
+<body>
+    <a id="top"></a> 
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="bio.html">Biographie</a></li>
+                <li><a href="oeuvre.html">Œuvre</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="ressources.html">Ressources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <div class="banner-container">
+        <img src="../images/fond.jpg" alt="Bannière du site" class="banner-image">
+        <h1 class="banner-title">Quiz sur Jean-Marie Hullot</h1>
+    </div>
+
+    <div class="quiz-container">
+        <h2 id="question-number">Question X/10</h2>
+        <p id="question-text">La question apparaîtra ici.</p>
+        
+        <div id="answer-buttons" class="quiz-options">
+            </div>
+        
+        <button id="next-btn" class="submit-btn" disabled>Suivant</button>
+        
+        <div id="result-container" style="display: none;">
+            <h3>Résultats du Quiz</h3>
+            <p id="final-score"></p>
+            <button id="restart-btn" class="submit-btn">Recommencer</button>
+        </div>
+    </div>
+
+    <form action="#top" method="get">
+        <button type="submit">Retour en haut</button>
+    </form>
+	</main>
+	<script src="../js/quiz.js"></script>
+    <footer>
+        <p>&copy; 2025 - Projet MIASHS</p>
+    </footer>
+</body>
+</html>
